@@ -1,9 +1,9 @@
 const cacheName = "DefaultCompany-blackjack-1.0";
 const contentToCache = [
-    "Build/3.loader.js",
-    "Build/3.framework.js",
-    "Build/3.data",
-    "Build/3.wasm",
+    "Build/4.loader.js",
+    "Build/4.framework.js",
+    "Build/4.data",
+    "Build/4.wasm",
     "TemplateData/style.css"
 
 ];
